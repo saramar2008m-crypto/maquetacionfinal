@@ -8,7 +8,7 @@
 /* PAGINA 1 */
 /* ------------*/
 body {
-    background-color: #2f2f2f;
+    background-color: #6b1515;
 }
 
 /* 🔥 FORZAR QUE NO SE ROMPA */
@@ -19,13 +19,13 @@ body {
 
 /* IZQUIERDA */
 .bloquePrincipal1 {
-    background-color: orange;
+    background-color: rgb(150, 138, 218);
     height: 180px;
     border-radius: 10px;
 }
 
 .cuadroPequeno1 {
-    background-color: orange;
+    background-color: rgb(231, 169, 228);
     width: 150px;
     height: 80px;
     border-radius: 10px;
@@ -33,14 +33,14 @@ body {
 
 /* TEXTOS */
 .linea1 {
-    background-color: #7c7c7c;
+    background-color: #d468cb;
     height: 10px;
     width: 100%;
     border-radius: 5px;
 }
 
 .lineaCorta1 {
-    background-color: #bfbfbf;
+    background-color: #1ecebf;
     height: 25px;
     width: 60%;
     border-radius: 5px;
@@ -48,7 +48,7 @@ body {
 
 /* DERECHA */
 .sidebar1 {
-    background-color: #444444;
+    background-color: #6b1515;
     border-radius: 10px;
 }
 
@@ -63,12 +63,12 @@ body {
 /* ------------*/
 
 body {
-    background: #111;
+    background: rgb(150, 138, 218);
     font-family: Arial, sans-serif;
 }
 
 .header2 {
-    background: #666;
+    background: #d468cb;
     height: 180px;
     display: flex;
     align-items: center;
@@ -78,7 +78,7 @@ body {
 .logo2 {
     width: 100px;
     height: 100px;
-    background: #d99b2b;
+    background: #1ecebf;
     margin-right: 20px;
 }
 
@@ -89,14 +89,14 @@ body {
 .title2 {
     width: 300px;
     height: 20px;
-    background: #ddd;
+    background: #6b1515;
     margin-bottom: 10px;
 }
 
 .lines2 {
     width: 80%;
     height: 10px;
-    background: #888;
+    background: rgb(150, 138, 218);
     margin-bottom: 10px;
 }
 
@@ -109,20 +109,20 @@ body {
 
 .main-content2 {
     flex: 3;
-    background: #222;
+    background: #d468cb;
     padding: 20px;
 }
 
 .hero2 {
     height: 200px;
-    background: #444;
+    background: #1ecebf;
     margin-bottom: 20px;
 }
 
 .text-lines2 {
     width: 100%;
     height: 10px;
-    background: #555;
+    background: #6b1515;
     margin-bottom: 20px;
 }
 
@@ -134,13 +134,13 @@ body {
 .card2 {
     width: 20%;
     height: 70px;
-    background: #555;
+    background: rgb(150, 138, 218);
 }
 
 .sidebar2 {
     align-items: row;
     flex: 1;
-    background: #444;
+    background: #d468cb;
     padding: 20px;
 }
 
@@ -156,40 +156,40 @@ body {
 }
 
 .red1 {
-    background: #b30021;
+    background: #1ecebf;
 }
 
 .red2 {
-    background: #d9002f;
+    background: #6b1515;
 }
 
 .red3 {
-    background: #cc0029;
+    background: rgb(150, 138, 218);
 }
 
 .red4 {
-    background: #f04a3e;
+    background: #d468cb;
 }
 
 .text-lines-12 {
     flex: 1;
     width: 100%;
     height: 10px;
-    background: #777;
+    background: #1ecebf;
     margin-bottom: 20px;
 }
 
 .text-lines-22 {
     width: 100%;
     height: 10px;
-    background: #777;
+    background: #6b1515;
     margin-bottom: 20px;
 }
 
 .text-lines-32 {
     width: 100%;
     height: 10px;
-    background: #777;
+    background: rgb(150, 138, 218);
     margin-bottom: 20px;
 }
 
@@ -197,7 +197,7 @@ body {
     flex: 1;
     width: 100%;
     height: 10px;
-    background: #777;
+    background: #d468cb;
     margin-bottom: 20px;
 }
 
@@ -316,25 +316,25 @@ body {
 /* ========================= */
 
 .topbar {
-    background: #1a1a1a;
+    background: #7c3ab3;
     padding: 15px;
     align-items: center;
 }
 
 .logo3 {
     height: 40px;
-    background: red;
+    background: rgb(68, 77, 197);
 }
 
 .icons div {
     height: 20px;
-    background: gray;
+    background: rgb(190, 102, 164);
     margin-bottom: 5px;
 }
 
 .search .btn {
     height: 30px;
-    background: gray;
+    background: rgb(4, 187, 147);
 }
 
 .main {
@@ -343,7 +343,7 @@ body {
 
 .header .red3 {
     height: 150px;
-    background: red;
+    background: #7c3ab3;
 }
 
 .hero {
